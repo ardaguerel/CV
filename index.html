@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arda Gürel — Clinical Research Specialist</title>
+<meta name="description" content="Arda Gürel — Clinical Research Specialist: clinical trial contracts, budgets, study start-up and regulatory compliance (ICH-GCP, TİTCK, KVKK). İstanbul, Türkiye.">
+<meta name="author" content="Arda Gürel">
+<meta property="og:title" content="Arda Gürel — Clinical Research Specialist">
+<meta property="og:description" content="Clinical trial contracts, budgets, study start-up and regulatory compliance across a five-hospital network in Türkiye.">
+<meta property="og:type" content="profile">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f2b46'/%3E%3Ctext x='32' y='42' font-family='Segoe UI,Arial' font-size='28' font-weight='700' fill='%2357c4c9' text-anchor='middle'%3EAG%3C/text%3E%3C/svg%3E">
+<script>
+  (function () {
+    var r = document.documentElement, lang = null, theme = null;
+    try { lang = localStorage.getItem('cv-lang'); theme = localStorage.getItem('cv-theme'); } catch (e) {}
+    if (!lang) lang = (navigator.language || '').toLowerCase().indexOf('tr') === 0 ? 'tr' : 'en';
+    if (!theme) theme = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    r.setAttribute('data-lang', lang); r.setAttribute('lang', lang); r.setAttribute('data-theme', theme);
+  })();
+</script>
+<style>
+  :root {
+    --bg: #f3f5f8; --card: #ffffff; --ink: #172331; --muted: #5d6a7a; --line: #e2e7ee;
+    --accent: #0f7c86; --accent-ink: #0b5f67; --accent-soft: #e3f3f4;
+    --hero1: #0f2b46; --hero2: #163d5f; --hero-ink: #ffffff; --hero-muted: #b9c9d9; --gold: #57c4c9;
+    --shadow: 0 1px 2px rgba(16,30,50,.06), 0 4px 14px rgba(16,30,50,.06);
+  }
+  :root[data-theme="dark"] {
+    --bg: #0c141d; --card: #131e2a; --ink: #e4ebf2; --muted: #93a3b5; --line: #223142;
+    --accent: #4cc1c8; --accent-ink: #7fd6db; --accent-soft: #15343b;
+    --hero1: #08131f; --hero2: #10263b; --hero-muted: #9db3c7;
+    --shadow: 0 1px 2px rgba(0,0,0,.3), 0 6px 18px rgba(0,0,0,.25);
+  }
+  :root[data-lang="en"] .tr, :root[data-lang="tr"] .en { display: none !important; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.6 "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+    transition: background .25s, color .25s;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+
+  /* Top bar */
+  .topbar {
+    position: sticky; top: 0; z-index: 10; background: rgba(15,43,70,.92); color: #fff;
+    backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+  }
+  :root[data-theme="dark"] .topbar { background: rgba(8,19,31,.92); }
+  .topbar .wrap { display: flex; align-items: center; gap: 18px; height: 56px; }
+  .brand { font-weight: 700; letter-spacing: .02em; color: #fff; opacity: 0; transition: opacity .25s; white-space: nowrap; }
+  .scrolled .brand { opacity: 1; }
+  .nav { display: flex; gap: 18px; margin-left: auto; font-size: 14.5px; }
+  .nav a { color: var(--hero-muted); }
+  .nav a:hover { color: #fff; text-decoration: none; }
+  .toggles { display: flex; gap: 8px; }
+  .tbtn {
+    font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; color: #fff;
+    background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.22);
+    border-radius: 999px; padding: 5px 11px; line-height: 1.2;
+  }
+  .tbtn:hover { background: rgba(255,255,255,.16); }
+  .tbtn svg { width: 15px; height: 15px; vertical-align: -3px; fill: currentColor; }
+  .lang-sw b { color: var(--gold); }
+
+  /* Hero */
+  .hero {
+    background: radial-gradient(1200px 400px at 80% -10%, rgba(87,196,201,.22), transparent 60%),
+                linear-gradient(135deg, var(--hero1), var(--hero2));
+    color: var(--hero-ink); padding: 56px 0 64px;
+  }
+  .hero .wrap { display: flex; gap: 36px; align-items: center; }
+  .photo {
+    width: 168px; height: 168px; border-radius: 50%; object-fit: cover; flex: 0 0 168px;
+    border: 4px solid rgba(255,255,255,.9); box-shadow: 0 10px 30px rgba(0,0,0,.35);
+  }
+  .hero h1 { margin: 0; font-size: 46px; line-height: 1.08; letter-spacing: -.015em; font-weight: 700; }
+  .hero .role { margin: 10px 0 0; font-size: 21px; color: var(--gold); font-weight: 600; }
+  .hero .sub { margin: 6px 0 0; color: var(--hero-muted); font-size: 15.5px; }
+  .cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px; font: inherit; font-size: 14.5px; font-weight: 600;
+    padding: 9px 16px; border-radius: 8px; cursor: pointer; border: 1px solid transparent;
+    text-decoration: none !important; transition: transform .15s, background .15s;
+  }
+  .btn:hover { transform: translateY(-1px); }
+  .btn svg { width: 17px; height: 17px; fill: currentColor; }
+  .btn-light { background: #fff; color: #0f2b46; }
+  .btn-ghost { background: rgba(255,255,255,.08); color: #fff; border-color: rgba(255,255,255,.3); }
+  .btn-ghost:hover { background: rgba(255,255,255,.16); }
+
+  /* Figures */
+  .figures { margin-top: -34px; position: relative; }
+  .figs {
+    display: grid; grid-template-columns: repeat(4, 1fr); background: var(--card);
+    border-radius: 14px; box-shadow: var(--shadow); border: 1px solid var(--line); overflow: hidden;
+  }
+  .fig { padding: 20px 18px; text-align: center; border-right: 1px solid var(--line); }
+  .fig:last-child { border-right: 0; }
+  .fig .n { font-size: 34px; font-weight: 700; color: var(--accent); line-height: 1.1; font-variant-numeric: tabular-nums; }
+  .fig .l { font-size: 13.5px; color: var(--muted); margin-top: 4px; }
+
+  /* Sections */
+  section { padding: 44px 0 0; scroll-margin-top: 64px; }
+  .sec-h { display: flex; align-items: center; gap: 12px; margin: 0 0 20px; }
+  .sec-h h2 { margin: 0; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+  .sec-h::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--shadow); padding: 22px 24px; }
+  .about p { margin: 0; font-size: 16.5px; }
+
+  /* Timeline */
+  .timeline { position: relative; padding-left: 30px; }
+  .timeline::before { content: ""; position: absolute; left: 9px; top: 8px; bottom: 8px; width: 2px; background: var(--line); }
+  .tl { position: relative; margin-bottom: 18px; }
+  .tl::before {
+    content: ""; position: absolute; left: -27px; top: 26px; width: 14px; height: 14px; border-radius: 50%;
+    background: var(--card); border: 3px solid var(--accent);
+  }
+  .tl.now::before { background: var(--accent); box-shadow: 0 0 0 5px var(--accent-soft); }
+  .tl-head { display: flex; justify-content: space-between; gap: 16px; align-items: baseline; flex-wrap: wrap; }
+  .tl h3 { margin: 0; font-size: 18px; }
+  .tl .org { color: var(--accent-ink); font-weight: 600; font-size: 15px; margin-top: 2px; }
+  .when { color: var(--muted); font-size: 14px; white-space: nowrap; }
+  .tl .lead { margin: 10px 0 0; }
+  .badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+  .badge { font-size: 12.5px; font-weight: 600; background: var(--accent-soft); color: var(--accent-ink); padding: 3px 10px; border-radius: 999px; }
+  details { margin-top: 12px; }
+  summary {
+    cursor: pointer; font-size: 14px; font-weight: 600; color: var(--accent); list-style: none;
+    display: inline-flex; align-items: center; gap: 6px; user-select: none;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary::before { content: "▸"; transition: transform .2s; display: inline-block; }
+  details[open] summary::before { transform: rotate(90deg); }
+  details ul { margin: 10px 0 0; padding-left: 20px; }
+  details li { margin-bottom: 6px; font-size: 15px; }
+
+  /* Grids */
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .card h3 { margin: 0 0 10px; font-size: 16px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 7px; }
+  .tags > span { font-size: 13.5px; padding: 4px 10px; border-radius: 6px; background: var(--accent-soft); color: var(--accent-ink); }
+  .edu .when { display: block; margin-top: 2px; }
+  .edu p { margin: 8px 0 0; font-size: 14.5px; color: var(--muted); }
+  .list { list-style: none; margin: 0; padding: 0; }
+  .list li { display: flex; justify-content: space-between; gap: 14px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .list li:last-child { border-bottom: 0; }
+  .list .what { font-weight: 600; }
+  .list .who { color: var(--muted); font-size: 14.5px; }
+  .lang-row { display: flex; justify-content: space-between; padding: 6px 0; }
+  .lang-row span:last-child { color: var(--muted); font-size: 14.5px; }
+  .meter { height: 6px; border-radius: 3px; background: var(--line); overflow: hidden; margin-bottom: 8px; }
+  .meter i { display: block; height: 100%; background: var(--accent); border-radius: 3px; }
+
+  /* Contact */
+  .contact { text-align: center; padding: 34px 24px; }
+  .contact h3 { font-size: 24px; margin: 0 0 6px; }
+  .contact p { margin: 0 0 20px; color: var(--muted); }
+  .contact .cta { justify-content: center; margin-top: 0; }
+  .btn-accent { background: var(--accent); color: #fff; }
+  :root[data-theme="dark"] .btn-accent { color: #06242a; }
+  .btn-outline { background: transparent; color: var(--accent); border-color: var(--accent); }
+  .email-out { margin-top: 16px; font-size: 17px; font-weight: 600; min-height: 1.6em; }
+  .email-out button { margin-left: 8px; font-size: 13px; padding: 4px 10px; }
+  footer { text-align: center; color: var(--muted); font-size: 13.5px; padding: 40px 0 48px; }
+
+  /* Reveal on scroll */
+  .reveal { opacity: 0; transform: translateY(14px); transition: opacity .5s ease, transform .5s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .reveal { opacity: 1; transform: none; transition: none; }
+  }
+
+  /* Responsive */
+  @media (max-width: 860px) {
+    .nav { display: none; }
+    .toggles { margin-left: auto; }
+    .grid3 { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 640px) {
+    .hero { padding: 36px 0 56px; }
+    .hero .wrap { flex-direction: column; text-align: center; gap: 18px; }
+    .photo { width: 128px; height: 128px; flex-basis: 128px; }
+    .hero h1 { font-size: 34px; }
+    .hero .role { font-size: 18px; }
+    .cta { justify-content: center; }
+    .figs { grid-template-columns: 1fr 1fr; }
+    .fig:nth-child(2) { border-right: 0; }
+    .fig:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+    .grid2, .grid3 { grid-template-columns: 1fr; }
+    .wrap { padding: 0 16px; }
+    .card { padding: 18px; }
+    .list li { flex-direction: column; gap: 2px; }
+  }
+
+  /* Print / Save as PDF */
+  @media print {
+    @page { size: A4; margin: 11mm 12mm; }
+    :root, :root[data-theme="dark"] {
+      --bg: #fff; --card: #fff; --ink: #172331; --muted: #5d6a7a; --line: #dfe4ea;
+      --accent: #0f6c75; --accent-ink: #0b5f67; --accent-soft: #e8f3f4; --shadow: none;
+    }
+    html, body { font-size: 9.6pt; line-height: 1.45; background: #fff; }
+    .topbar, .cta, .contact-sec, summary, .badges, footer { display: none !important; }
+    .wrap { max-width: none; padding: 0; }
+    .hero { background: #fff !important; color: var(--ink); padding: 0 0 8px; border-bottom: 2px solid var(--accent); }
+    .hero .wrap { flex-direction: row; text-align: left; gap: 16px; }
+    .hero h1 { font-size: 22pt; }
+    .hero .role { color: var(--accent); font-size: 12.5pt; margin-top: 4px; }
+    .hero .sub { color: var(--muted); font-size: 9.6pt; margin-top: 2px; }
+    .photo { width: 26mm; height: 26mm; flex-basis: 26mm; border: 0; box-shadow: none; }
+    .figures { margin-top: 8px; }
+    .figs { grid-template-columns: repeat(4, 1fr) !important; border: 1px solid var(--line); border-radius: 6px; }
+    .fig { padding: 5px; border-bottom: 0 !important; border-right: 1px solid var(--line) !important; }
+    .fig:last-child { border-right: 0 !important; }
+    .fig .n { font-size: 14pt; }
+    .fig .l { font-size: 8pt; margin-top: 0; }
+    section { padding-top: 12px; }
+    .sec-h { margin-bottom: 6px; break-after: avoid; }
+    .sec-h h2 { font-size: 8.5pt; }
+    .reveal { opacity: 1 !important; transform: none !important; }
+    .card { border: 0; padding: 0; border-radius: 0; box-shadow: none; }
+    .about p { font-size: 9.6pt; }
+    .timeline { padding-left: 20px; }
+    .timeline::before { left: 5px; }
+    .tl { margin-bottom: 10px; break-inside: avoid; }
+    .tl::before { left: -20px; top: 5px; width: 10px; height: 10px; border-width: 2px; box-shadow: none !important; }
+    .tl h3 { font-size: 10.5pt; }
+    .tl .org { font-size: 9.6pt; }
+    .when { font-size: 9pt; }
+    .tl .lead { margin-top: 3px; }
+    details { margin-top: 3px; }
+    details ul { margin-top: 2px; padding-left: 16px; }
+    details li { font-size: 9.4pt; margin-bottom: 2px; }
+    .grid2 { grid-template-columns: 1fr 1fr !important; gap: 10px 18px; }
+    .grid3 { grid-template-columns: repeat(3, 1fr) !important; gap: 14px; }
+    .card h3 { font-size: 10pt; margin-bottom: 4px; }
+    .tags { gap: 4px; }
+    .tags > span { font-size: 8.5pt; padding: 1px 6px; }
+    .edu, .list li, .grid2 > .card, .grid2 > div { break-inside: avoid; }
+    .edu p { font-size: 9pt; margin-top: 3px; }
+    .list li { padding: 4px 0; flex-direction: row !important; }
+    .list .who { font-size: 9pt; }
+    .lang-row { padding: 2px 0; }
+    .meter { height: 4px; margin-bottom: 4px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span class="brand">Arda Gürel</span>
+    <nav class="nav">
+      <a href="#experience"><span class="en">Experience</span><span class="tr">Deneyim</span></a>
+      <a href="#skills"><span class="en">Skills</span><span class="tr">Yetkinlikler</span></a>
+      <a href="#education"><span class="en">Education</span><span class="tr">Eğitim</span></a>
+      <a href="#contact"><span class="en">Contact</span><span class="tr">İletişim</span></a>
+    </nav>
+    <div class="toggles">
+      <button class="tbtn lang-sw" id="langBtn" type="button" aria-label="Switch language / Dili değiştir">
+        <span class="en"><b>EN</b> · TR</span><span class="tr">EN · <b>TR</b></span>
+      </button>
+      <button class="tbtn" id="themeBtn" type="button" aria-label="Toggle dark mode">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.39 5.39 0 0 1-4.4 2.26 5.4 5.4 0 0 1-3.14-9.8c-.44-.06-.9-.1-1.36-.1z"/></svg>
+      </button>
+    </div>
+  </div>
+</div>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <img class="photo" alt="Arda Gürel" src="data:image/jpeg;base64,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">
+    <div>
+      <h1>Arda Gürel</h1>
+      <p class="role"><span class="en">Clinical Research Specialist</span><span class="tr">Klinik Araştırma Uzmanı</span></p>
+      <p class="sub"><span class="en">M.Sc. Molecular Bioengineering · MBA · İstanbul, Türkiye</span><span class="tr">Y.L. Moleküler Biyomühendislik · MBA · İstanbul, Türkiye</span></p>
+      <div class="cta">
+        <a class="btn btn-light" href="https://www.linkedin.com/in/ardagurel" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95v5.66H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a>
+        <a class="btn btn-ghost" href="https://github.com/ardaguerel" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8 0 3.2.9.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1.1.9 2.2v3.3c0 .3.1.7.8.6A12 12 0 0 0 12 .3"/></svg>GitHub</a>
+        <a class="btn btn-ghost" href="#contact">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4.2-8 5-8-5V6l8 5 8-5v2.2z"/></svg><span class="en">Contact</span><span class="tr">İletişim</span></a>
+        <button class="btn btn-ghost" type="button" id="printBtn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20h14v-2H5v2zm14-9h-4V3H9v8H5l7 7 7-7z"/></svg><span class="en">Save as PDF</span><span class="tr">PDF olarak kaydet</span></button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="figures">
+  <div class="wrap">
+    <div class="figs">
+      <div class="fig"><div class="n" data-count="6" data-suffix="+">6+</div><div class="l"><span class="en">years in clinical research</span><span class="tr">yıl klinik araştırma</span></div></div>
+      <div class="fig"><div class="n" data-count="50" data-suffix="+">50+</div><div class="l"><span class="en">contract &amp; budget negotiations</span><span class="tr">sözleşme &amp; bütçe müzakeresi</span></div></div>
+      <div class="fig"><div class="n" data-count="5">5</div><div class="l"><span class="en">hospital sites covered</span><span class="tr">hastane merkezi</span></div></div>
+      <div class="fig"><div class="n" data-count="3">3</div><div class="l"><span class="en">working languages</span><span class="tr">çalışma dili</span></div></div>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <section id="about" class="reveal">
+    <div class="sec-h"><h2><span class="en">Profile</span><span class="tr">Profil</span></h2></div>
+    <div class="card about">
+      <p class="en">Clinical research professional with 6+ years of trial site management across oncology, stem cell technologies, diabetes and neurodegenerative disease. I lead study start-up, protocol feasibility, and budget and contract negotiation with pharmaceutical sponsors and CROs within ICH-GCP, TİTCK and KVKK frameworks, drawing on a molecular bioengineering background (M.Sc., TU Dresden) and an MBA.</p>
+      <p class="tr">Onkoloji, kök hücre teknolojileri, diyabet ve nörodejeneratif hastalıklar alanlarında 6+ yıl araştırma merkezi yönetimi deneyimine sahip klinik araştırma uzmanı. ICH-GCP, TİTCK ve KVKK çerçevelerinde çalışma başlangıç (start-up) süreçlerini, protokol fizibilitesini ve ilaç firmaları ile CRO’larla bütçe ve sözleşme müzakerelerini yönetir; moleküler biyomühendislik altyapısını (Y.L., TU Dresden) MBA ile birleştirir.</p>
+    </div>
+  </section>
+
+  <section id="experience" class="reveal">
+    <div class="sec-h"><h2><span class="en">Experience</span><span class="tr">Deneyim</span></h2></div>
+    <div class="timeline">
+
+      <article class="tl now card">
+        <div class="tl-head">
+          <div>
+            <h3><span class="en">Clinical Research Specialist</span><span class="tr">Klinik Araştırma Uzmanı</span></h3>
+            <div class="org"><span class="en">Memorial Health Group · General Directorate, Clinical Research Unit</span><span class="tr">Memorial Sağlık Grubu · Genel Müdürlük, Klinik Araştırmalar Birimi</span></div>
+          </div>
+          <span class="when"><span class="en">Nov 2024 – Present</span><span class="tr">Kas 2024 – Hâlen</span></span>
+        </div>
+        <p class="lead en">Run study start-up and conduct across a five-hospital network (İstanbul, Ankara, Antalya, Kayseri, Diyarbakır), from protocol feasibility to contracts, budgets and billing.</p>
+        <p class="lead tr">Beş hastaneli ağda (İstanbul, Ankara, Antalya, Kayseri, Diyarbakır) klinik çalışmaların start-up ve yürütme süreçlerini, protokol fizibilitesinden sözleşme, bütçe ve faturalandırmaya kadar yönetir.</p>
+        <div class="badges">
+          <span class="badge"><span class="en">TİTCK Phase I centre approval</span><span class="tr">TİTCK Faz I merkez onayı</span></span>
+          <span class="badge"><span class="en">50+ negotiations</span><span class="tr">50+ müzakere</span></span>
+          <span class="badge"><span class="en">Framework pricing</span><span class="tr">Çerçeve fiyatlandırma</span></span>
+        </div>
+        <details>
+          <summary><span class="en">Show details</span><span class="tr">Ayrıntıları göster</span></summary>
+          <ul class="en">
+            <li>Secured TİTCK approval of Memorial's Phase I centre application (2026): established the requirements, co-authored the SOPs the unit adopted, compiled and submitted the dossier, and managed post-audit revisions.</li>
+            <li>Conducted 50+ negotiations of budgets, clinical trial agreements and amendments with pharmaceutical sponsors and CROs, indexed to TL inflation and SUT / TTB HUV reference tariffs.</li>
+            <li>Introduced sponsor-level framework price offers valid for one to two years, so later agreements close on pre-agreed terms.</li>
+            <li>Consolidated branch-level confidentiality agreements into a single group-level agreement; manage master agreements and master CDAs.</li>
+            <li>Implemented the investigator-fee payment process required by the amended Private Hospitals Regulation (2026) and issued a bilingual reference to sponsors and CROs.</li>
+            <li>Documented the unit's contracting, invoicing and investigator-payment practices in a process handbook and draft SOPs.</li>
+          </ul>
+          <ul class="tr">
+            <li>Memorial’in TİTCK Faz I merkez başvurusunun onaylanmasını sağladı (2026): gereklilikleri netleştirdi, birimce benimsenen SOP’ların hazırlanmasına katkı verdi, dosyayı derleyip sundu ve denetim sonrası revizyonları tamamladı.</li>
+            <li>İlaç firmaları ve CRO’larla bütçe, sözleşme ve tadilatlar üzerine 50’yi aşkın müzakere yürüttü; fiyatlandırmayı TL enflasyonu ile SUT ve TTB HUV referans tarifelerine endeksledi.</li>
+            <li>Sponsor bazında bir ila iki yıl geçerli çerçeve fiyat teklifleri oluşturarak sonraki sözleşmelerin mutabık kalınan koşullarla ilerlemesini sağladı.</li>
+            <li>Şube bazlı gizlilik sözleşmelerini grup düzeyinde tek bir sözleşmede birleştirdi; çerçeve sözleşmeleri ve çerçeve CDA’ları yönetmektedir.</li>
+            <li>Özel Hastaneler Yönetmeliği değişikliğinin (2026) gerektirdiği araştırmacı ücreti ödeme sürecini uygulamaya aldı ve sponsor ile CRO’lara iki dilli bir referans belge iletti.</li>
+            <li>Birimin sözleşme, faturalandırma ve araştırmacı ödemesi uygulamalarını bir süreç el kitabı ve SOP taslaklarıyla yazılı hale getirdi.</li>
+          </ul>
+        </details>
+      </article>
+
+      <article class="tl card">
+        <div class="tl-head">
+          <div>
+            <h3><span class="en">Clinical Research Coordinator &amp; Acting Branch Unit Head</span><span class="tr">Klinik Araştırma Koordinatörü &amp; Şube Birim Sorumlusu Vekili</span></h3>
+            <div class="org">Düzen Laboratuvarlar Grubu · İstanbul</div>
+          </div>
+          <span class="when"><span class="en">Mar 2020 – Nov 2024</span><span class="tr">Mar 2020 – Kas 2024</span></span>
+        </div>
+        <p class="lead en">Owned the proposal–budget–contract workflow with pharmaceutical sponsors and led sponsor and foreign authority audits.</p>
+        <p class="lead tr">İlaç firmalarıyla teklif–bütçe–sözleşme süreçlerinin tamamını yönetti; sponsor ve yabancı otorite denetimlerini yürüttü.</p>
+        <details>
+          <summary><span class="en">Show details</span><span class="tr">Ayrıntıları göster</span></summary>
+          <ul class="en">
+            <li>Managed the proposal–budget–contract workflow from first contact through execution, and sourced and coordinated external services (sample collection, genetic, biochemical and imaging analyses) per protocol.</li>
+            <li>Led foreign authority and sponsor quality audits in English, implemented CAPA plans, and acted as branch unit head.</li>
+            <li>Authored and updated SOPs aligned with TİTCK, ICH-GCP and KVKK.</li>
+            <li>Administered sponsor-funded patient support programmes and analysed and reported programme metrics.</li>
+          </ul>
+          <ul class="tr">
+            <li>İlk görüşmeden imzaya kadar teklif–bütçe–sözleşme sürecini yönetti; protokol doğrultusunda numune toplama, genetik, biyokimyasal ve görüntüleme gibi dış hizmetleri temin edip koordine etti.</li>
+            <li>Yabancı otorite ve sponsor kalite denetimlerini İngilizce yürüttü, CAPA planlarını uyguladı ve Şube Birim Sorumlusu Vekili olarak görev yaptı.</li>
+            <li>TİTCK, ICH-GCP ve KVKK ile uyumlu SOP’lar oluşturdu ve güncelledi.</li>
+            <li>Sponsor destekli hasta destek programlarını yönetti; program metriklerini analiz edip raporladı.</li>
+          </ul>
+        </details>
+      </article>
+
+      <article class="tl card">
+        <div class="tl-head">
+          <div>
+            <h3><span class="en">Research Associate</span><span class="tr">Araştırma Görevlisi</span></h3>
+            <div class="org"><span class="en">Corbeil Lab and Gavalabs · Technische Universität Dresden, Germany</span><span class="tr">Corbeil Laboratuvarı ve Gavalabs · Technische Universität Dresden, Almanya</span></div>
+          </div>
+          <span class="when"><span class="en">Oct 2016 – Aug 2017</span><span class="tr">Eki 2016 – Ağu 2017</span></span>
+        </div>
+        <p class="lead en">M.Sc. thesis on primary cilia in leukaemia and fibrosarcoma cell lines, reporting a previously undescribed finding in HT1080 cells.</p>
+        <p class="lead tr">Lösemi ve fibrosarkom hücre hatlarında primer silya üzerine yüksek lisans tezi; HT1080 hücrelerinde daha önce tanımlanmamış bir bulgu raporladı.</p>
+        <details>
+          <summary><span class="en">Show details</span><span class="tr">Ayrıntıları göster</span></summary>
+          <ul class="en">
+            <li>Immunofluorescence staining and confocal microscopy of primary cilia in KG1a and HT1080 cells.</li>
+            <li>Studied the role of the mitochondrial enzyme ALDH1B1 in pancreatic progenitor differentiation in 3D spheroid culture, with quantitative image analysis in FIJI.</li>
+          </ul>
+          <ul class="tr">
+            <li>KG1a ve HT1080 hücrelerinde primer silyanın immünofloresan boyama ve konfokal mikroskopiyle incelenmesi.</li>
+            <li>Mitokondriyal enzim ALDH1B1’in pankreatik progenitör farklılaşmasındaki rolünün 3B sferoid kültürde incelenmesi; FIJI ile nicel görüntü analizi.</li>
+          </ul>
+        </details>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="skills" class="reveal">
+    <div class="sec-h"><h2><span class="en">Skills</span><span class="tr">Yetkinlikler</span></h2></div>
+    <div class="grid2">
+      <div class="card">
+        <h3><span class="en">Clinical &amp; regulatory</span><span class="tr">Klinik &amp; regülasyon</span></h3>
+        <div class="tags">
+          <span>ICH-GCP</span><span>TİTCK</span><span>KVKK / GDPR</span>
+          <span><span class="en">Study start-up</span><span class="tr">Start-up</span></span>
+          <span><span class="en">Protocol feasibility</span><span class="tr">Protokol fizibilitesi</span></span>
+          <span><span class="en">Procedure extraction for billing</span><span class="tr">Faturalandırma için prosedür çıkarımı</span></span>
+          <span><span class="en">SOP development</span><span class="tr">SOP geliştirme</span></span>
+          <span><span class="en">Sponsor &amp; CRO audits</span><span class="tr">Sponsor &amp; CRO denetimleri</span></span>
+          <span>CAPA</span>
+        </div>
+      </div>
+      <div class="card">
+        <h3><span class="en">Commercial &amp; contractual</span><span class="tr">Ticari &amp; sözleşmesel</span></h3>
+        <div class="tags">
+          <span><span class="en">CTA &amp; CDA review</span><span class="tr">CTA &amp; CDA incelemesi</span></span>
+          <span><span class="en">Budget negotiation</span><span class="tr">Bütçe müzakeresi</span></span>
+          <span><span class="en">Framework pricing</span><span class="tr">Çerçeve fiyatlandırma</span></span>
+          <span><span class="en">Contract amendments</span><span class="tr">Sözleşme tadilatları</span></span>
+          <span><span class="en">SUT / TTB HUV benchmarking</span><span class="tr">SUT / TTB HUV kıyaslaması</span></span>
+          <span><span class="en">Financial reconciliation</span><span class="tr">Finansal mutabakat</span></span>
+        </div>
+      </div>
+      <div class="card">
+        <h3><span class="en">Therapeutic areas</span><span class="tr">Terapötik alanlar</span></h3>
+        <div class="tags">
+          <span><span class="en">Oncology</span><span class="tr">Onkoloji</span></span>
+          <span><span class="en">Stem cell technologies</span><span class="tr">Kök hücre teknolojileri</span></span>
+          <span><span class="en">Diabetes</span><span class="tr">Diyabet</span></span>
+          <span><span class="en">Tissue engineering</span><span class="tr">Doku mühendisliği</span></span>
+          <span><span class="en">Neurodegenerative disease</span><span class="tr">Nörodejeneratif hastalıklar</span></span>
+        </div>
+      </div>
+      <div class="card">
+        <h3><span class="en">Tools</span><span class="tr">Araçlar</span></h3>
+        <div class="tags">
+          <span>Python</span><span>Power BI</span><span>Tableau</span><span>Excel / VBA</span><span>MATLAB</span><span>ImageJ / FIJI</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education" class="reveal">
+    <div class="sec-h"><h2><span class="en">Education</span><span class="tr">Eğitim</span></h2></div>
+    <div class="grid3">
+      <div class="card edu">
+        <h3>MBA</h3>
+        <div class="org" style="color:var(--accent-ink);font-weight:600"><span class="en">Altınbaş University</span><span class="tr">Altınbaş Üniversitesi</span></div>
+        <span class="when"><span class="en">Oct 2023 – Jan 2025</span><span class="tr">Eki 2023 – Oca 2025</span></span>
+        <p><span class="en">GPA 4.0 / 4.0 · Merit Scholarship. Graduation project: AI applications in healthcare.</span><span class="tr">GPA 4.0 / 4.0 · Başarı Bursu. Bitirme projesi: sağlıkta yapay zekâ uygulamaları.</span></p>
+      </div>
+      <div class="card edu">
+        <h3><span class="en">M.Sc. Molecular Bioengineering</span><span class="tr">Y.L. Moleküler Biyomühendislik</span></h3>
+        <div class="org" style="color:var(--accent-ink);font-weight:600">Technische Universität Dresden</div>
+        <span class="when"><span class="en">Sep 2015 – Nov 2017</span><span class="tr">Eyl 2015 – Kas 2017</span></span>
+        <p><span class="en">Thesis: primary cilia in leukaemia and fibrosarcoma cell lines.</span><span class="tr">Tez: lösemi ve fibrosarkom hücre hatlarında primer silya.</span></p>
+      </div>
+      <div class="card edu">
+        <h3><span class="en">B.Sc. Genetics &amp; Bioengineering</span><span class="tr">Lisans, Genetik &amp; Biyomühendislik</span></h3>
+        <div class="org" style="color:var(--accent-ink);font-weight:600"><span class="en">Yeditepe University</span><span class="tr">Yeditepe Üniversitesi</span></div>
+        <span class="when"><span class="en">Sep 2011 – Jun 2015</span><span class="tr">Eyl 2011 – Haz 2015</span></span>
+        <p><span class="en">GPA 3.47 / 4.0 · Merit Scholarship. Thesis: biodegradable polymer scaffolds for spinal cord injury repair.</span><span class="tr">GPA 3.47 / 4.0 · Başarı Bursu. Tez: omurilik yaralanması onarımı için biyobozunur polimer iskeleler.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="certifications" class="reveal">
+    <div class="grid2">
+      <div>
+        <div class="sec-h"><h2><span class="en">Certifications</span><span class="tr">Sertifikalar</span></h2></div>
+        <div class="card">
+          <ul class="list">
+            <li><div><div class="what"><span class="en">Good Clinical Practice, Ver 6.0 (TİTCK-approved)</span><span class="tr">İyi Klinik Uygulamalar, Ver 6.0 (TİTCK onaylı)</span></div><div class="who">Üsküdar Üniversitesi / AİFD / Memorial</div></div><span class="when"><span class="en">Dec 2024</span><span class="tr">Ara 2024</span></span></li>
+            <li><div><div class="what">Forward Program</div><div class="who">McKinsey &amp; Company</div></div><span class="when"><span class="en">Jul 2024</span><span class="tr">Tem 2024</span></span></li>
+            <li><div><div class="what"><span class="en">6th Early Phase Clinical Research Symposium</span><span class="tr">6. Erken Faz Klinik Araştırma Sempozyumu</span></div><div class="who"><span class="en">İzmir Blood Diseases and Cancer Research Association</span><span class="tr">İzmir Kan Hastalıkları ve Kanser Araştırma Derneği</span></div></div><span class="when"><span class="en">Jan 2025</span><span class="tr">Oca 2025</span></span></li>
+            <li><div><div class="what"><span class="en">Introduction to Good Clinical Practice</span><span class="tr">İyi Klinik Uygulamalar’a Giriş</span></div><div class="who">Monitor Medikal Araştırma</div></div><span class="when"><span class="en">Feb 2021</span><span class="tr">Şub 2021</span></span></li>
+            <li><div><div class="what">GLP · GMP · ISO/IEC 17025 · ISO 22716</div><div class="who"><span class="en">TSC Management Systems Academy</span><span class="tr">TSC Yönetim Sistemleri Akademisi</span></div></div><span class="when"><span class="en">Oct 2013</span><span class="tr">Eki 2013</span></span></li>
+          </ul>
+        </div>
+      </div>
+      <div>
+        <div class="sec-h"><h2><span class="en">Languages &amp; interests</span><span class="tr">Diller &amp; ilgi alanları</span></h2></div>
+        <div class="card">
+          <div class="lang-row"><span><span class="en">Turkish</span><span class="tr">Türkçe</span></span><span><span class="en">Native</span><span class="tr">Ana dil</span></span></div>
+          <div class="meter"><i style="width:100%"></i></div>
+          <div class="lang-row"><span><span class="en">English</span><span class="tr">İngilizce</span></span><span><span class="en">Advanced · TOEFL iBT 110</span><span class="tr">İleri · TOEFL iBT 110</span></span></div>
+          <div class="meter"><i style="width:92%"></i></div>
+          <div class="lang-row"><span><span class="en">German</span><span class="tr">Almanca</span></span><span><span class="en">Proficient</span><span class="tr">İyi</span></span></div>
+          <div class="meter"><i style="width:72%"></i></div>
+          <div class="tags" style="margin-top:16px">
+            <span><span class="en">Photography</span><span class="tr">Fotoğrafçılık</span></span>
+            <span><span class="en">Competitive English Scrabble</span><span class="tr">Yarışmalı İngilizce Scrabble</span></span>
+            <span>Aikido</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="reveal contact-sec">
+    <div class="sec-h"><h2><span class="en">Contact</span><span class="tr">İletişim</span></h2></div>
+    <div class="card contact">
+      <h3><span class="en">Let's talk</span><span class="tr">İletişime geçin</span></h3>
+      <p><span class="en">For roles, collaborations or questions, email me or connect on LinkedIn.</span><span class="tr">Pozisyonlar, iş birlikleri veya sorularınız için e-posta gönderebilir ya da LinkedIn’den bağlantı kurabilirsiniz.</span></p>
+      <div class="cta">
+        <button class="btn btn-accent" type="button" id="emailBtn" data-u="lerugadra" data-d="moc.evil">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4.2-8 5-8-5V6l8 5 8-5v2.2z"/></svg><span class="en">Show email address</span><span class="tr">E-posta adresini göster</span></button>
+        <a class="btn btn-outline" href="https://www.linkedin.com/in/ardagurel" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <div class="email-out" id="emailOut" aria-live="polite"></div>
+    </div>
+  </section>
+
+</main>
+
+<footer>© Arda Gürel · <span class="en">Built as a single page, no tracking.</span><span class="tr">Tek sayfa, izleme yok.</span></footer>
+
+<script>
+  (function () {
+    var root = document.documentElement;
+    function store(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+
+    document.getElementById('langBtn').addEventListener('click', function () {
+      var next = root.getAttribute('data-lang') === 'en' ? 'tr' : 'en';
+      root.setAttribute('data-lang', next); root.setAttribute('lang', next); store('cv-lang', next);
+    });
+    document.getElementById('themeBtn').addEventListener('click', function () {
+      var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      root.setAttribute('data-theme', next); store('cv-theme', next);
+    });
+
+    // Sticky bar shows the name once the hero has scrolled away
+    function onScroll() { document.body.classList.toggle('scrolled', window.scrollY > 260); }
+    window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+    // Protected email: assembled only on click
+    var eb = document.getElementById('emailBtn'), out = document.getElementById('emailOut');
+    eb.addEventListener('click', function () {
+      var rev = function (s) { return s.split('').reverse().join(''); };
+      var addr = rev(eb.getAttribute('data-u')) + '@' + rev(eb.getAttribute('data-d'));
+      out.innerHTML = '';
+      var a = document.createElement('a'); a.href = 'mailto:' + addr; a.textContent = addr; out.appendChild(a);
+      var c = document.createElement('button'); c.type = 'button'; c.className = 'btn btn-outline';
+      c.textContent = root.getAttribute('data-lang') === 'tr' ? 'Kopyala' : 'Copy';
+      c.addEventListener('click', function () {
+        if (navigator.clipboard) navigator.clipboard.writeText(addr).then(function () {
+          c.textContent = root.getAttribute('data-lang') === 'tr' ? 'Kopyalandı' : 'Copied';
+        });
+      });
+      out.appendChild(c);
+    });
+
+    // Print: open all details first
+    document.getElementById('printBtn').addEventListener('click', function () { window.print(); });
+    var opened = [];
+    window.addEventListener('beforeprint', function () {
+      [].slice.call(document.querySelectorAll('[data-count]')).forEach(function (n) { n.textContent = n.getAttribute('data-count') + (n.getAttribute('data-suffix') || ''); });
+      opened = [].slice.call(document.querySelectorAll('details:not([open])'));
+      opened.forEach(function (d) { d.open = true; });
+    });
+    window.addEventListener('afterprint', function () { opened.forEach(function (d) { d.open = false; }); });
+
+    // Reveal sections and count up figures
+    var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var revealEls = [].slice.call(document.querySelectorAll('.reveal'));
+    var nums = [].slice.call(document.querySelectorAll('[data-count]'));
+    if (!('IntersectionObserver' in window) || reduce) {
+      revealEls.forEach(function (el) { el.classList.add('in'); });
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.08 });
+    revealEls.forEach(function (el) { io.observe(el); });
+
+    function countUp(el) {
+      var end = +el.getAttribute('data-count'), suf = el.getAttribute('data-suffix') || '', t0 = null, dur = 1100;
+      function step(t) {
+        if (!t0) t0 = t;
+        var p = Math.min(1, (t - t0) / dur), v = Math.round(end * (1 - Math.pow(1 - p, 3)));
+        el.textContent = v + suf;
+        if (p < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    }
+    var io2 = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) { countUp(e.target); io2.unobserve(e.target); } });
+    }, { threshold: 0.6 });
+    nums.forEach(function (n) { n.textContent = '0' + (n.getAttribute('data-suffix') || ''); io2.observe(n); });
+  })();
+</script>
+</body>
+</html>
